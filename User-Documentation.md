@@ -22,7 +22,6 @@ Players continue alternating turns until either:
 OR
 2. A draw is declared if all spaces on the board are filled, and no player has earned 3 in a row (vertically, horizontally nor diagonally)
 
-***
 After the game has ended, the players can choose to begin another game or quit the program.
 > (The input must be 'p' to play another game, or 'q' to quit the program)
 
