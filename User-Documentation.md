@@ -25,7 +25,7 @@ OR
 After the game has ended, the players can choose to begin another game or quit the program.
 > (The input must be 'p' to play another game, or 'q' to quit the program)
 
-
+Logs generated from the game can be found in the file game-log.py
 
 
 
