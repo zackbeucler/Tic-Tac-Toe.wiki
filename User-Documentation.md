@@ -25,7 +25,4 @@ OR
 After the game has ended, the players can choose to begin another game or quit the program.
 > (The input must be 'p' to play another game, or 'q' to quit the program)
 
-
-
-
-
+To view the logs that record information on the game, after the game is finished, navigate to the repository folder on your computer and open the file "game-log.log"
