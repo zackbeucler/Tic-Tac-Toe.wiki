@@ -1,5 +1,5 @@
 _**To start and play the game**_:
-1. Open Tic-tac-toe.py on your machine and run the code.
+1. Open Tic-tac-toe.py on your machine and it should run the code. 
 2. Read the rules as they are displayed on screen, and examine the game board diagram.
 > (The **board** is a 3x3 grid, where the indices of each space are 1,2,3 left-to-right across the top row, 4,5,6 across the middle row, and 7,8,9 across the bottom row.)
 3. Player 0 should input their name and press enter.
@@ -24,6 +24,8 @@ OR
 
 After the game has ended, the players can choose to begin another game or quit the program.
 > (The input must be 'p' to play another game, or 'q' to quit the program)
+
+
 
 
 
